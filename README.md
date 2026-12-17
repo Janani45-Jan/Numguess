@@ -53,3 +53,7 @@ java -cp ".;lib\mysql-connector-j-26.10.0.jar" NumberGuessingGUI
 ## Developer
 
 Created as a Java programming project to practise GUI development, database connectivity, and object-oriented programming.
+
+## Game Screenshot
+
+![Number Guessing Game](screenshots/game-home.png)
