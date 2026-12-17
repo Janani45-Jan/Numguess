@@ -1,0 +1,4 @@
+*.class
+leaderboard.txt
+*.log
+.vscode/
